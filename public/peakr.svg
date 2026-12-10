@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
   <rect width="32" height="32" rx="6" fill="#09090B"/>
-  <g transform="translate(4 4)" stroke="#EDECEA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
-    <path d="m8 3 4 8 5-5 5 15H2L8 3z"/>
+  <!-- Monochrome Variante der Peakr-Bildmarke: Wegpunkt-Ring mit Gipfel (Original Waldgrün/Terrakotta) -->
+  <g transform="translate(5.2 5.2) scale(0.45)" fill="#EDECEA">
+    <path d="M11.88 38.54A19.9 19.9 0 1 1 36.12 38.54L33.59 34.16A14.9 14.9 0 1 0 14.41 34.16Z"/>
+    <path d="M24 22.75L36.99 45.25L11.01 45.25Z"/>
   </g>
 </svg>
