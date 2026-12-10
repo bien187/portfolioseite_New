@@ -50,7 +50,7 @@ export const PERSONAL_PROJECTS = [
     live: "https://garmin-hub.vercel.app/demo",
     liveLabel: "Demo ansehen",
     liveHint: "Öffentliche Demo mit Beispieldaten",
-    repo: "https://github.com/bien187/garmin-hub/tree/main",
+    repo: "https://github.com/bien187/garmin-hub-central",
     img: "/garmin-hub.svg",
     desc: "Garmin Hub ist aus meiner eigenen Vorbereitung auf die Grenadier-Eignungsprüfung entstanden. Die Anwendung bündelt Trainings-, Schlaf- und Gesundheitsdaten aus Garmin Connect und wertet sie aus, um Fortschritte, Belastung und Regeneration übersichtlich darzustellen. Eine regelbasierte Engine erstellt daraus einen adaptiven Trainingsplan, der laufend an das aktuelle Trainingsziel angepasst wird. Workouts und Routen können direkt auf die Garmin-Uhr übertragen werden.",
   },
